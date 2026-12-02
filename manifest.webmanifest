@@ -1,1 +1,22 @@
-{"name":"M²StageView","short_name":"M²StageView","start_url":"./index.html","scope":"./","display":"standalone","orientation":"landscape","background_color":"#08111f","theme_color":"#08111f","icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"}]}
+{
+  "name": "M2StageView V77",
+  "short_name": "M2StageView",
+  "start_url": "./M2StageView_V77_iPad_Poti_Controls.html",
+  "display": "standalone",
+  "background_color": "#08111f",
+  "theme_color": "#08111f",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
